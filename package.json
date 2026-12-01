@@ -1,0 +1,16 @@
+{
+  "name": "efficht",
+  "version": "13.0.0",
+  "private": true,
+  "description": "Efficht school management: frontend (Next.js) + backend (Node API).",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend && npm install",
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "start": "concurrently -n backend,frontend \"npm start --prefix backend\" \"npm start --prefix frontend\"",
+    "typecheck": "npm run typecheck --prefix backend && npm run typecheck --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
