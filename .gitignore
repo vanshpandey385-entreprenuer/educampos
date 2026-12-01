@@ -1,9 +1,5 @@
-node_modules
-.next
-.data
-*.tsbuildinfo
-.env.local
-next-env.d.ts
+
+# Environment secrets
 .env
 .env.*
 !.env.example
